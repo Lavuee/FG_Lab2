@@ -1,0 +1,21 @@
+<div class="align-card">
+  <div class="card">
+    <h1>{{title}}</h1>
+    <h2><strong>Recipe Name:</strong> {{recipeName}}</h2>
+    <h2><strong>Orders:</strong> {{order}}</h2>
+    <h2><strong>Ingredients:</strong> {{mainIngredients}}</h2>
+    <hr>
+    <p><input type="text" [value]="recipeName" readonly><br></p>
+    <p><input type="text" [value]="order" readonly><br></p>
+    <p><input type="text" [value]="mainIngredients" readonly></p>
+
+    <hr>
+      <p><input #newRecipeName type="text" placeholder="New Order Name"><br></p>
+      <p><input #newOrder type="text" placeholder="Number of Order"><br></p>
+      <p><input #newMainIngredients type="text" placeholder="Order Ingredients"><br></p>
+
+    <button (click)="updates(newRecipeName, newOrder, newMainIngredients)">
+      Update Recipe
+    </button>
+  </div>
+</div>

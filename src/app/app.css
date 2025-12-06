@@ -1,0 +1,51 @@
+* {
+    font-family: 'Poppins', sans-serif;
+
+}
+h1{
+    background-color: rgb(249, 232, 219);
+    text-align: center;
+    color: orangered;
+}
+h2{
+    background-color:  rgb(249, 232, 219);
+    height: 1pc;
+    font-weight: normal;
+    font-size: 120%;
+}
+h2 strong{
+    font-weight: bold;
+}
+p{
+    height: 1pc;
+}
+button{
+    background-color: orangered;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 0.3pc;
+    font-size: 16px;
+}
+.align-card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card{
+    align-items: center;
+    max-width: 420px;
+    width: 100%;
+    padding: 34px;
+    border-radius: 0.5pc;
+    border: 2px solid orangered;
+    background-color: rgb(249, 232, 219);
+}
+input{
+    width: 98%;
+    height: 150%;
+    padding: 0 5px;
+    border: 2pc ;
+    border-radius: 0.2pc;
+    border-bottom-width: 2.5px;  
+}
